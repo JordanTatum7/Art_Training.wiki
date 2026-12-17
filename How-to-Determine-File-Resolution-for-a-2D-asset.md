@@ -1,0 +1,1 @@
+This page will describe several methods to determine file resolution, why giving a file resolution is important, and standards on best practices.
