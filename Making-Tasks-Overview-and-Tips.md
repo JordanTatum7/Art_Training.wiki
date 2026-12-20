@@ -1,0 +1,1 @@
+This page will cover how to make tasks, along with advice on making an effective art task.
