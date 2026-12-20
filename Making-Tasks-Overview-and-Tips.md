@@ -23,10 +23,16 @@ Depending on how the template is set up, the default text in your task may be di
 
 At a minimum, each task should include a description, and a list of deliverables
 
-**Description**
+**Description:**
 The description says what the task is. For example, 'Draw a tabby cat that is sleeping. It should have 6 pixel black line art." 
 
-**Deliverables**
-This section says what the artist needs to submit. This typically includes the the amount of files, file type, and image resolution. For example 'Submit 1 png that is 512x512 pixels with a transparent background'. Many artists aren't familiar with the differences between pngs/jpegs/tifs files, or other file types such as the ones for 3D games, so being specific avoids the artist needing to reexport their work. If you are unsure what the image resolution should be, check [[How to Determine File Resolution for a 2D asset]]
+**Deliverables:**
+This section says what the artist needs to submit. This typically includes the the amount of files, file type, and image resolution. For example 'Submit 1 png that is 512x512 pixels with a transparent background'. Many artists aren't familiar with the differences between pngs/jpegs/tifs files, or other file types such as the ones for 3D games, so being specific avoids the artist needing to reexport their work. If you are unsure what the image resolution should be, check [[How to Determine File Resolution for a 2D asset]]. 
 
+### Step 3: Other Details
+You can include additional information in the other details section. It is highly recommended you include references, mockups, or link other issues if relevant. 
+
+**References and Mockups**: To add an image to a task, you can drag and drop the image in the task description. If a task is particularly complicated (for example, an asset that needs to repeat cleanly when placed next to each other, including a simple mock up can very helpful to illustrate how it should work. The mockups do not need to be pretty, as long as they illustrate the concept. 
+
+**Linking Issues**: If a task has information that may be useful for an artist in another task, you can link them. For example, an artist is working on an art task, but narrative details for the character are in the narrative task. By putting a hashtag and then the issue number of the task you want to link (#[Number]), you can link the task. For example, if the narrative task number was 255, you can add 'The narrative task: #255' into the description of the art task, and now members can link on the link to go directly to the narrative task. 
 
